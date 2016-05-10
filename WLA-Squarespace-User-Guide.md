@@ -1,0 +1,36 @@
+Announcement bar
+General Site Settings
+Logo (can't edit this for the website, but used on the donate page)
+Name
+Address, City, Zip (Business vs Physical)
+Email
+Phone Number
+Social Accounts
+
+
+Navigation
+Subnavigation
+Pages: Linked vs Non-Linked
+
+Setting up a page
+- Navigation Title
+- Page Title
+- Page Layout(Default, Homepage, Sidebar)
+- Description
+- Media > Banner Image
+
+Custom Content (aka Custom Post Types):
+- Custom Hero (Homepage Only)
+- Summary Block
+- Button Block
+- Icons Block (Homepage Only)
+- Media Highlights
+- Feature Block
+- Text Highlights
+- Image Highlights
+- Image Gallery
+- Team Block
+- Quote Block
+- Call to Action
+- Text
+
