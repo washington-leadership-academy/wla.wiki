@@ -33,8 +33,10 @@ Setting up a page
 - Media > Banner Image
 
 ***
+
 **News/Blog**
 - Adding a Post
+
 ***
 Custom Content on a page (aka Custom Post Types):
 - Custom Hero (Homepage Only)
