@@ -5,4 +5,4 @@
 [Logo](https://github.com/washington-leadership-academy/wla/wiki/Logo)
 
 ###News/Blog
-Adding a Post
+[Adding a News Post](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-News-Post)
