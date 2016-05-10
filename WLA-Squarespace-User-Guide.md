@@ -1,16 +1,29 @@
 Announcement bar
-General Site Settings
+
+***
+
+**General Site Settings**
+
 Logo (can't edit this for the website, but used on the donate page)
+
 Name
+
 Address, City, Zip (Business vs Physical)
+
 Email
+
 Phone Number
+
 Social Accounts
 
+
+***
 
 Navigation
 Subnavigation
 Pages: Linked vs Non-Linked
+
+***
 
 Setting up a page
 - Navigation Title
@@ -19,7 +32,10 @@ Setting up a page
 - Description
 - Media > Banner Image
 
-Custom Content (aka Custom Post Types):
+***
+News/Blog
+***
+Custom Content on a page (aka Custom Post Types):
 - Custom Hero (Homepage Only)
 - Summary Block
 - Button Block
@@ -33,4 +49,3 @@ Custom Content (aka Custom Post Types):
 - Quote Block
 - Call to Action
 - Text
-
