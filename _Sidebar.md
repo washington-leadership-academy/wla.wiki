@@ -1,1 +1,1 @@
-new sidebar
+[Announcement Bar](https://github.com/washington-leadership-academy/wla/wiki/Announcement-Bar)
