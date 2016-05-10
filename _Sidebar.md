@@ -3,3 +3,6 @@
 
 ### General Site Settings
 [Logo](https://github.com/washington-leadership-academy/wla/wiki/Logo)
+
+###News/Blog
+- Adding a Post
