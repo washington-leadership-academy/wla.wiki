@@ -2,7 +2,7 @@
 
 ***
 
-**General Site Settings**
+#General Site Settings
 
 [Logo (Donate Page)](https://github.com/washington-leadership-academy/wla/wiki/Logo-(Squarespace-Donate-Page))
 
