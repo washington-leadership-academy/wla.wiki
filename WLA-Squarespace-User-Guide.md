@@ -8,7 +8,7 @@
 
 Name
 
-Address, City, Zip (Business vs Physical)
+Address (Business and Physical)
 
 Email
 
