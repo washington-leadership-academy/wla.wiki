@@ -3,7 +3,8 @@
 
 ### General Site Settings
 [Logo (Donate Page)](https://github.com/washington-leadership-academy/wla/wiki/Logo-(Squarespace-Donate-Page))
-[Address (Business and Physical)](https://github.com/washington-leadership-academy/wla/wiki/Address-(Business-and-Physical))
+
+[Address (Business/Physical)](https://github.com/washington-leadership-academy/wla/wiki/Address-(Business-and-Physical))
 
 ###News/Blog
 [Adding a News Post](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-News-Post)
