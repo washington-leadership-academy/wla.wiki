@@ -1,6 +1,6 @@
-[Announcement Bar](https://github.com/washington-leadership-academy/wla/wiki/Announcement-Bar)
+##Global
 
-***
+[Announcement Bar](https://github.com/washington-leadership-academy/wla/wiki/Announcement-Bar)
 
 ##General Site Settings
 
