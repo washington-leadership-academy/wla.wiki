@@ -4,7 +4,7 @@
 
 **General Site Settings**
 
-[Logo (can't edit this for the website, but is used on the donate page)](https://github.com/washington-leadership-academy/wla/wiki/Logo)
+[Logo (Donate Page)](https://github.com/washington-leadership-academy/wla/wiki/Logo-(Squarespace-Donate-Page))
 
 Name
 
