@@ -4,7 +4,7 @@
 ### General Site Settings
 [Logo (Donate Page)](https://github.com/washington-leadership-academy/wla/wiki/Logo-(Squarespace-Donate-Page))
 
-[Name & Address (Business/Physical)](https://github.com/washington-leadership-academy/wla/wiki/Name-&-Address-(Business-and-Physical))
+[Name & Address (Business & Physical)](https://github.com/washington-leadership-academy/wla/wiki/Name-&-Address-(Business-&-Physical))
 
 [Contact Email & Phone](https://github.com/washington-leadership-academy/wla/wiki/Contact-Email-&-Phone)
 
