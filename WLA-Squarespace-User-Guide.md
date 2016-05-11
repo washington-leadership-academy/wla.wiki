@@ -2,7 +2,7 @@
 
 ***
 
-#General Site Settings
+##General Site Settings
 
 [Logo (Donate Page)](https://github.com/washington-leadership-academy/wla/wiki/Logo-(Squarespace-Donate-Page))
 
@@ -30,7 +30,7 @@ Setting up a page
 
 ***
 
-**News/Blog**
+##News/Blog
 
 [Adding a News Post](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-News-Post)
 
