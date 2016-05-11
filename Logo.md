@@ -1,4 +1,4 @@
-##Note
+##Disclaimer
 The WLA logo is hardcoded and cannot be modified via Squarespace on all pages except for the **Donate** page.
 
 
