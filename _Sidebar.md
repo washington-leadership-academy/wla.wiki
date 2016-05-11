@@ -6,5 +6,7 @@
 
 [Address (Business/Physical)](https://github.com/washington-leadership-academy/wla/wiki/Address-(Business-and-Physical))
 
+[Contact Email](https://github.com/washington-leadership-academy/wla/wiki/Contact-Email)
+
 ###News/Blog
 [Adding a News Post](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-News-Post)
