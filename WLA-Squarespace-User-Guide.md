@@ -12,7 +12,7 @@ Name
 
 [Contact Email & Phone](https://github.com/washington-leadership-academy/wla/wiki/Contact-Email-&-Phone)
 
-Social Accounts
+[Social Accounts](https://github.com/washington-leadership-academy/wla/wiki/Social-Accounts)
 
 
 ***
