@@ -10,7 +10,9 @@ Here you can edit the contact phone number and email that appears in the WLA sit
 
 
 
-##Note on Contact Page Email
-The email set on this page is not the email that receives messages from the [contact page](http://www.washingtonleadershipacademy.org/contact/).
+##Note on Contact Form
+The email set on this page is not the email that receives messages from the form [contact page](http://www.washingtonleadershipacademy.org/contact/), however it is the email that is displayed in the sidebar on the page.
 
-To set that email, you must go to the contact page and modify the block within that page itself.
+![screenshot](https://cloud.githubusercontent.com/assets/1167326/15186994/41f2e6be-176d-11e6-90f2-7706f1eb8620.png)
+
+To set the email that will receive messages via the contact form, you must go to the contact page and modify the block within that page itself.
