@@ -10,9 +10,7 @@ Name
 
 [Address (Business/Physical)](https://github.com/washington-leadership-academy/wla/wiki/Address-(Business-and-Physical))
 
-[Contact Email](
-
-Phone Number
+[Contact Email/Phone](https://github.com/washington-leadership-academy/wla/wiki/Contact-Email-Phone)
 
 Social Accounts
 
