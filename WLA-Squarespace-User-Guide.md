@@ -8,7 +8,7 @@
 
 Name
 
-Address (Business and Physical)
+[Address (Business/Physical)](https://github.com/washington-leadership-academy/wla/wiki/Address-(Business-and-Physical))
 
 Email
 
