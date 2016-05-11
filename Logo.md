@@ -1,9 +1,9 @@
 ##Disclaimer
-The WLA logo is hardcoded and cannot be modified via Squarespace on all pages except for the **Donate** page.
+The WLA logo is hardcoded and cannot be modified via Squarespace on all pages except for the **[Donate](https://secure.squarespace.com/commerce/donate?donatePageId=5728e93907eaa0e8e14c00c5)** page.
 
 
 
-###Modifying the Logo
+###Modifying the Logo on the Donate Page
 In most all cases, do not modify the WLA logo via Squarespace. If for some reason you still need to do so, perform the following actions:
 
 In the **Home Menu,** click **Design**, and then click **Logo & Title**.
