@@ -1,4 +1,3 @@
-## Social Accounts
 
 In the **Home Menu,** click **Settings**, and then click **Connected Accounts**.
 
