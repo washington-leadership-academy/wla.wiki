@@ -24,7 +24,7 @@
 
 [Adding a Page](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-Page)
 
-Navigation and Page Title
+[Navigation and Page Title](https://github.com/washington-leadership-academy/wla/wiki/Navigation-and-Page-Title)
 
 Page Layout(Default, Homepage, Sidebar)
 
