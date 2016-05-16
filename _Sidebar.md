@@ -31,9 +31,9 @@
 
 [Page Layout (Default, Homepage, Sidebar)](https://github.com/washington-leadership-academy/wla/wiki/Page-Layout-(Default,-Homepage,-Sidebar))
 
-Description
+[Description](https://github.com/washington-leadership-academy/wla/wiki/Description)
 
-Media > Banner Image
+[Media > Banner Image](https://github.com/washington-leadership-academy/wla/wiki/Media---Banner-Image)
 
 ###News/Blog
 [Adding a News Post](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-News-Post)
