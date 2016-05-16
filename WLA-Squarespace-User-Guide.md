@@ -15,7 +15,8 @@
 
 ***
 
-[Navigation](https://github.com/washington-leadership-academy/wla/wiki/Navigation)
+##Navigation
+[Main Navigation](https://github.com/washington-leadership-academy/wla/wiki/Main-Navigation)
 
 [Subnavigation (aka Using Folders)](https://github.com/washington-leadership-academy/wla/wiki/Subnavigation-(aka-Using-Folders))
 
