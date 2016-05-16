@@ -13,8 +13,9 @@
 [Social Accounts](https://github.com/washington-leadership-academy/wla/wiki/Social-Accounts)
 
 ***
+###Navigation
 
-[Navigation](https://github.com/washington-leadership-academy/wla/wiki/Navigation)
+[Main Navigation](https://github.com/washington-leadership-academy/wla/wiki/Navigation)
 
 [Subnavigation (aka Using Folders)](https://github.com/washington-leadership-academy/wla/wiki/Subnavigation-(aka-Using-Folders))
 
