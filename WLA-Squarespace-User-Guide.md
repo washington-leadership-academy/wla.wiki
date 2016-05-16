@@ -24,11 +24,11 @@
 ***
 
 ##Setting up a Page
-- Navigation Title
-- Page Title
-- Page Layout(Default, Homepage, Sidebar)
-- Description
-- Media > Banner Image
+Navigation Title
+Page Title
+Page Layout(Default, Homepage, Sidebar)
+Description
+Media > Banner Image
 
 ***
 
