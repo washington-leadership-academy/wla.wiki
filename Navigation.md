@@ -20,3 +20,4 @@ In the **Home Menu,** click **Pages**. Click and drag a page you want to move. R
 
 
 ##Adding a Submenu (aka '[Using Folders](https://support.squarespace.com/hc/en-us/articles/205813818)')
+In the **Home Menu**, click **Pages**, then click the **+** icon to add a new page.
