@@ -14,3 +14,5 @@ Select **Folder** from the **New Page** menu.
 Hover over the folder and click the cog icon to open the Folder Settings.
 
 Enter a name for the folder in the Navigation Title. This is the text that displays in the navigation. Then click Save.
+
+![screenshot](https://support.squarespace.com/hc/en-us/article_attachments/202348938/test__2_.jpg)
