@@ -1,4 +1,4 @@
-
+> The following is copied from the Squarespace user guide for [Using Folders](https://support.squarespace.com/hc/en-us/articles/205813818).
 ###Step 1 - Add folder.
 
 In the **Home Menu**, click **Pages**, then click the **+** icon to add a new page.
