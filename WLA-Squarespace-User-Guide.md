@@ -22,6 +22,8 @@
 
 ##Setting up a Page
 
+Adding a Page
+
 Navigation Title
 
 Page Title
