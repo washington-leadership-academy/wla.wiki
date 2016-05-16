@@ -1,8 +1,6 @@
 > The following is copied from the Squarespace userguide for [Adding an Announcement Bar](https://support.squarespace.com/hc/en-us/articles/205815318-Adding-an-Announcement-Bar).
 
 
-***
-
 
 ###Step 1 - Go to the Announcement Bar panel
 In the **Home Menu,** click **Design**, and then click **Announcement Bar**.
