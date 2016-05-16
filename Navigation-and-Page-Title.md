@@ -2,7 +2,11 @@ After adding a page (see [Adding a Page](https://github.com/washington-leadershi
 
 In the **Home Menu,** click **Pages**, and then click the **cog** icon for the page you want to modify.
 
+![screenshot](https://cloud.githubusercontent.com/assets/1167326/15304115/88af0338-1b89-11e6-9168-f674e8ce0625.png)
+
 Here, you can edit the **Navigation** and **Page** titles
+
+![screenshot](https://cloud.githubusercontent.com/assets/1167326/15304124/93fee3d4-1b89-11e6-9dab-ff32afc6e002.png)
 
 ###What is the Navigation Title? 
 
