@@ -24,9 +24,7 @@
 
 [Adding a Page](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-Page)
 
-Navigation Title
-
-Page Title
+Navigation Title vs Page Title
 
 Page Layout(Default, Homepage, Sidebar)
 
