@@ -23,7 +23,7 @@
 
 ***
 
-Setting up a page
+##Setting up a Page
 - Navigation Title
 - Page Title
 - Page Layout(Default, Homepage, Sidebar)
