@@ -20,5 +20,14 @@
 
 [Pages: Linked vs Non-Linked](https://github.com/washington-leadership-academy/wla/wiki/Pages:-Linked-vs-Non-Linked)
 
+***
+
+###Setting up a Page
+Navigation Title
+Page Title
+Page Layout(Default, Homepage, Sidebar)
+Description
+Media > Banner Image
+
 ###News/Blog
 [Adding a News Post](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-News-Post)
