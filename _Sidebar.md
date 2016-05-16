@@ -29,7 +29,7 @@
 
 [Navigation and Page Title](https://github.com/washington-leadership-academy/wla/wiki/Navigation-and-Page-Title)
 
-Page Layout(Default, Homepage, Sidebar)
+[Page Layout (Default, Homepage, Sidebar)](https://github.com/washington-leadership-academy/wla/wiki/Page-Layout-(Default,-Homepage,-Sidebar))
 
 Description
 
