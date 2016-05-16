@@ -17,7 +17,7 @@
 
 [Navigation](https://github.com/washington-leadership-academy/wla/wiki/Navigation)
 
-[Subnavigation](https://github.com/washington-leadership-academy/wla/wiki/Subnavigation)
+[Subnavigation (aka Using Folders)](https://github.com/washington-leadership-academy/wla/wiki/Subnavigation-(aka-Using-Folders))
 
 [Pages: Linked vs Non-Linked](https://github.com/washington-leadership-academy/wla/wiki/Pages:-Linked-vs-Non-Linked)
 
