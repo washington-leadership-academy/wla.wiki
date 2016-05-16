@@ -15,7 +15,7 @@
 
 ***
 
-Navigation
+[Navigation](https://github.com/washington-leadership-academy/wla/wiki/Navigation)
 
 Subnavigation
 
