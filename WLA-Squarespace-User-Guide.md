@@ -17,7 +17,7 @@
 
 [Navigation](https://github.com/washington-leadership-academy/wla/wiki/Navigation)
 
-Subnavigation
+[Subnavigation](https://github.com/washington-leadership-academy/wla/wiki/Subnavigation)
 
 Pages: Linked vs Non-Linked
 
