@@ -16,5 +16,7 @@
 
 [Navigation](https://github.com/washington-leadership-academy/wla/wiki/Navigation)
 
+[Subnavigation](https://github.com/washington-leadership-academy/wla/wiki/Subnavigation)
+
 ###News/Blog
 [Adding a News Post](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-News-Post)
