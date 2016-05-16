@@ -25,6 +25,8 @@
 
 ###Setting up a Page
 
+[Adding a Page](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-Page)
+
 Navigation Title
 
 Page Title
