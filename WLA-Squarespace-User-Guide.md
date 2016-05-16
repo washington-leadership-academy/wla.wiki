@@ -13,8 +13,6 @@
 [Social Accounts](https://github.com/washington-leadership-academy/wla/wiki/Social-Accounts)
 
 
-***
-
 ##Navigation
 [Main Navigation](https://github.com/washington-leadership-academy/wla/wiki/Main-Navigation)
 
