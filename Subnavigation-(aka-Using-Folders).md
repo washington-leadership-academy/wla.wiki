@@ -1,5 +1,6 @@
 
-##Adding a Submenu (aka '[Using Folders](https://support.squarespace.com/hc/en-us/articles/205813818)')
+###Step 1 - Add folder.
+
 In the **Home Menu**, click **Pages**, then click the **+** icon to add a new page.
 
 ![screenshot](https://support.squarespace.com/hc/en-us/article_attachments/202274927/test.jpg)
