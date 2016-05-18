@@ -11,7 +11,10 @@ Once added, you can drag and drop components within the page to determine the or
 To edit a component, hover on the component and click the **cog** icon to access the component's settings.
 ![screenshot](https://cloud.githubusercontent.com/assets/1167326/15367272/524b0cd8-1cf6-11e6-8935-84b7836004ca.png)
 
-There, you can edit the settings specific to the component. See this user guide's component section for details on each component's available settings.
+There, you can edit the settings specific to the component. See this user guide's [component section](https://github.com/washington-leadership-academy/wla/wiki/WLA-Squarespace-User-Guide#user-content-custom-content-on-a-page-aka-custom-post-typescomponents) for details on each component's available settings.
 ![screenshot](https://cloud.githubusercontent.com/assets/1167326/15367288/630cf4b4-1cf6-11e6-9b2e-2120d3b22146.png)
 
-##Deleting a Component
+##Removing a Component
+Hover and click on the **trash icon** to remove a component from the page.
+
+![screenshot](https://cloud.githubusercontent.com/assets/1167326/15367370/a96b7656-1cf6-11e6-8025-b02b42d9767e.png)
