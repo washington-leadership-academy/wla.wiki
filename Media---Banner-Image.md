@@ -1,12 +1,16 @@
 ##What is the Media Banner Image?
 The **Media Banner Image**  is what controls the image at the top of most pages on the site.
 
-##Image Recommendations
+##Image SizeRecommendations
 ###Homepage
 Recommended minimum size: 1450px wide by 700px tall
 
 ###Internal Pages
 Recommended minimum size: 1450px wide by 350px tall
+
+
+***
+
 ##Editing a Media Banner Image
 To access and modify a Media Banner Image, in the **Home Menu,** click **Pages**. 
 
