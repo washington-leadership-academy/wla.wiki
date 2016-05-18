@@ -5,6 +5,7 @@ To modify the text, button, and hero image on the homepage, in the **Home Menu,*
 
 Click on the **cog** icon on the first component block to edit the hero content. 
 > **Note**, do not drag and drop the component block to modify its position on the page. This homepage hero block should remain the first block at all times.
+
 ![screenshot](https://cloud.githubusercontent.com/assets/1167326/15366436/57e00bf2-1cf2-11e6-8e72-da13c417b2b9.png)
 
 ##Homepage Hero Tagline
