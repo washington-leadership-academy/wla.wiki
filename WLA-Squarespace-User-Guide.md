@@ -37,7 +37,7 @@
 [Adding a News Post](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-News-Post)
 
 ##Custom Content on a page (aka Custom Post Types):
-- Custom Hero (Homepage Only)
+[Custom Hero (Homepage Only)](https://github.com/washington-leadership-academy/wla/wiki/Custom-Hero-(Homepage-Only))
 - Summary Block
 - Button Block
 - Icons Block (Homepage Only)
