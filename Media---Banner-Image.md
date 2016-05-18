@@ -1,6 +1,12 @@
 ##What is the Media Banner Image?
 The **Media Banner Image**  is what controls the image at the top of most pages on the site.
 
+##Image Recommendations
+###Homepage
+Recommended minimum size: 1450px wide by 700px tall
+
+###Internal Pages
+Recommended minimum size: 1450px wide by 350px tall
 ##Editing a Media Banner Image
 To access and modify a Media Banner Image, in the **Home Menu,** click **Pages**. 
 
@@ -12,9 +18,3 @@ Click on **Media** to access the **Thumbnail/Banner Image**. Here you can edit a
 
 ![screenshot](https://cloud.githubusercontent.com/assets/1167326/15366003/6c964aa4-1cf0-11e6-9f3b-f86984ccd752.png)
 
-##Image Recommendations
-###Homepage
-Recommended minimum size: 1450px wide by 700px tall
-
-###Internal Pages
-Recommended minimum size: 1450px wide by 350px tall
