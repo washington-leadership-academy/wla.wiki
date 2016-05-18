@@ -5,3 +5,8 @@ To modify the text, button, and hero image on the homepage, in the **Home Menu,*
 
 Click on the **cog** icon on the first component block to edit the hero content.
 ![screenshot](https://cloud.githubusercontent.com/assets/1167326/15366436/57e00bf2-1cf2-11e6-8e72-da13c417b2b9.png)
+
+##Homepage Hero Tagline
+On the **Content** tab, you can update the tagline in the **Hero Title** field (the first field available). The second content field here is not connected to anything visible on the front end and can be ignored.
+
+![screenshot](https://cloud.githubusercontent.com/assets/1167326/15366474/8d57ec96-1cf2-11e6-8723-bb572a2a98ff.png)
