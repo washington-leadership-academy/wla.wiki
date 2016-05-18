@@ -37,3 +37,6 @@
 
 ###News/Blog
 [Adding a News Post](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-News-Post)
+
+###News/Blog
+[Adding a News Post](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-News-Post)
