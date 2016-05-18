@@ -36,7 +36,8 @@
 
 [Adding a News Post](https://github.com/washington-leadership-academy/wla/wiki/Adding-a-News-Post)
 
-##Custom Content on a page (aka Custom Post Types):
+##Custom Content on a page (aka Custom Post Types/Components)
+[Adding, Editing, and Deleting a Component on a Page](https://github.com/washington-leadership-academy/wla/wiki/Adding,-Editing,-and-Deleting-a-Component-on-a-Page)
 [Custom Hero (Homepage Only)](https://github.com/washington-leadership-academy/wla/wiki/Custom-Hero-(Homepage-Only))
 - Summary Block
 - Button Block
