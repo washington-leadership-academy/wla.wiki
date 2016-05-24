@@ -17,8 +17,6 @@ To add an image, go to the **Image Gallery** tab.
 
 Expand the images block by clicking the **arrow** in the upper right.
 
-![screenshot]("https://cloud.githubusercontent.com/assets/1167326/15507875/42df29ec-219b-11e6-847c-81b24bdb3c92.png")
-
 Here, you can remove an image by hovering and clicking the **trash** icon. You can also add a new image by clicking **Upload images**.
 
 ![screenshot](https://cloud.githubusercontent.com/assets/1167326/15507956/9b560eec-219b-11e6-90e0-634cd4450128.png)
