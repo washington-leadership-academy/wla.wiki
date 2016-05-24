@@ -13,3 +13,5 @@ You can edit the content of the component either upon creation or also by clicki
 Click on the **Feature Block** tab in the editor to 
 - **add description text**
 - **add/edit block's featured image**
+
+![screenshot](https://cloud.githubusercontent.com/assets/1167326/15509236/c3bef86c-21a0-11e6-8dbb-09d846e3a1a0.png)
