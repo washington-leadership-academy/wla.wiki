@@ -46,7 +46,8 @@
 - Media Highlights
 - Feature Block
 - Text Highlights
-- Image Highlights
+
+[Image Highlights](https://github.com/washington-leadership-academy/wla/wiki/Image-Highlights)
 
 [Image Gallery](https://github.com/washington-leadership-academy/wla/wiki/Image-Gallery)
 
