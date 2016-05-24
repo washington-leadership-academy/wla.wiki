@@ -10,9 +10,9 @@ In the **Home Menu,** click **Pages**, and then click into the page of which you
 ##Editing Summary block content
 You can edit the content of the component either upon creation or also by clicking the **cog** icon on the component tile.
 
-Add a Title in the first tab. This title will be used as the component title on the live site and also will display on the tile of the Squarespace interface in the page's overview.
+1) Add a Title in the first tab. This title will be used as the component title on the live site and also will display on the tile of the Squarespace interface in the page's overview.
 
-Click on the Summary Block tab in the editor to add a summary description.
+2) Click on the Summary Block tab in the editor to add a summary description.
 
 ![](https://cloud.githubusercontent.com/assets/1198350/15508761/c4d4e808-219e-11e6-8c3e-78b59dac1c18.png)
 ![](https://cloud.githubusercontent.com/assets/1198350/15508762/c4e6cc08-219e-11e6-9339-6cea4bd570c3.png)
