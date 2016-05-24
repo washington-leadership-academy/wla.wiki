@@ -4,7 +4,7 @@ A summary block is used to offer an broad overview of a page's content. It shoul
 ![Example of a Summary Block](https://cloud.githubusercontent.com/assets/1198350/15508697/768969a8-219e-11e6-81f2-11bfe786b16a.png)
 
 ##Adding a Summary block
-In the **Home Menu,** click **Pages**, and then click into the page of which you want to add a **Summary Block**. Click the **+** icon to add a component to the page and select **Call to Action**.
+In the **Home Menu,** click **Pages**, and then click into the page of which you want to add a **Summary Block**. Click the **+** icon to add a component to the page and select **Summary Block**.
 ![screenshot](https://cloud.githubusercontent.com/assets/1167326/15505688/8372e81c-2192-11e6-87d2-f68f2048514e.png)
 
 ##Editing Summary block content
