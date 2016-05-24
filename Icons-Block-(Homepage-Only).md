@@ -12,4 +12,4 @@ You can edit the content of the component either upon creation or also by clicki
 1) Add a Title in the first tab. This title will be used as the component title on the live site and also will display on the tile of the Squarespace interface in the page's overview.
 
 2) Click on the Icons Block tab in the editor to edit each icon description.
-[](https://cloud.githubusercontent.com/assets/1198350/15511587/2fdd3474-21aa-11e6-95c2-ef2f949be13b.png)
+![Edit Icons Block](https://cloud.githubusercontent.com/assets/1198350/15511587/2fdd3474-21aa-11e6-95c2-ef2f949be13b.png)
