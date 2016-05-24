@@ -48,8 +48,10 @@
 - Text Highlights
 - Image Highlights
 - Image Gallery
-- Team Block
-- Quote Block
+
+[Team Block](https://github.com/washington-leadership-academy/wla/wiki/Team-Block)
+
+[Quote Block](https://github.com/washington-leadership-academy/wla/wiki/Quote-Block)
 
 [Call to Action](https://github.com/washington-leadership-academy/wla/wiki/Call-to-Action)
 - Text
