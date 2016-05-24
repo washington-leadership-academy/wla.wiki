@@ -5,3 +5,8 @@ In the **Home Menu,** click **Pages**, and then click into the page oh which you
 
 ##Editing Block Content
 You can edit the content of the component either upon creation or also by clicking the **cog** icon on the component tile.
+
+![screenshot](https://cloud.githubusercontent.com/assets/1167326/15506925/747ac5d2-2197-11e6-9bef-87041f2366a8.png)
+
+Make sure to add a title to your block as it will allow you to easily determine which block is which in the Overview section of the page:
+![screenshot](https://cloud.githubusercontent.com/assets/1167326/15506962/9bc715aa-2197-11e6-9f49-05123dbbdbf3.png)
