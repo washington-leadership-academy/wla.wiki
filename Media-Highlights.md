@@ -8,10 +8,32 @@ You can edit the content of the component either upon creation or also by clicki
 
 **Add a Title** in the first tab. This title will be used as the component title on the live site and also will display on the tile of the Squarespace interface in the page's overview.
 
-![screenshot](https://cloud.githubusercontent.com/assets/1167326/15509188/97353d42-21a0-11e6-8d4e-4ed2186cedfd.png)
+![screenshot](https://cloud.githubusercontent.com/assets/1167326/15509510/ca96d438-21a1-11e6-925f-ca9c3b946c18.png)
 
-Click on the **Feature Block** tab in the editor to 
-- **add description text**
-- **add/edit block's featured image**
+Click on the **Feature Block** tab in the editor to edit block content.
 
-![screenshot](https://cloud.githubusercontent.com/assets/1167326/15509236/c3bef86c-21a0-11e6-8dbb-09d846e3a1a0.png)
+This block's structure includes:
+- **Highlight 1**
+- **Callout**
+- **Highlight 2**
+
+![screenshot](https://cloud.githubusercontent.com/assets/1167326/15509614/12bcc394-21a2-11e6-9ea7-528645815050.png)
+
+###Editing Highlights
+The two highlights consist of the following fields (edit the fields in Squarespace as needed):
+- **Title**
+- **Description**
+- **Link Text** (optional)
+- **Link Url** (optional)
+
+To show or hide a link inside of one of the highlights, fill in or clear the fields in the editor.
+
+###Editing Callout
+The callout consists of:
+- **Text**
+- **Link Text**
+- **Link URL**
+
+The callout is intended to either be used as a place for statistics, quotes, or announcements. We recommend using the link text/url with announcements. That way, you can link to a news post detailing the announcement. 
+
+
