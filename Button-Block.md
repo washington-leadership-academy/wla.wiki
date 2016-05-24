@@ -12,7 +12,12 @@ You can edit the content of the component either upon creation or also by clicki
 
 1) Add a Title in the first tab. This title will be used as the component title on the live site and also will display on the tile of the Squarespace interface in the page's overview.
 
-2) Click on the Button Block tab in the editor to add a summary description.
+2) In the main content area, select the pin to open up more options. Scroll down and select either a regular button, or the donation button. Configure the options for the button as needed. (Parts of the donation page are configured through the donation button, ie. donation amounts.) You can choose a style for the button in the next step.
+
+3) Click on the Button Block tab in the editor to add a summary description. From here you can also customize the style of the button: Gold, or Teal.
+
 
 ![](https://cloud.githubusercontent.com/assets/1198350/15508761/c4d4e808-219e-11e6-8c3e-78b59dac1c18.png)
-![](https://cloud.githubusercontent.com/assets/1198350/15508762/c4e6cc08-219e-11e6-9339-6cea4bd570c3.png)
+![](https://cloud.githubusercontent.com/assets/1198350/15510449/51cb02dc-21a5-11e6-941f-4ad1a8d5af95.png)
+![Adding a Button](https://cloud.githubusercontent.com/assets/1198350/15510346/f10a33be-21a4-11e6-9da9-ee5e2823b69c.gif)
+![Adding a Donation Button](https://cloud.githubusercontent.com/assets/1198350/15510347/f115daca-21a4-11e6-906b-7f3a504b60e1.gif)
