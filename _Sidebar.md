@@ -40,3 +40,5 @@
 
 ###Custom Content on a page (aka Custom Post Types):
 [Custom Hero (Homepage Only)](https://github.com/washington-leadership-academy/wla/wiki/Custom-Hero-(Homepage-Only))
+
+[Call to Action](https://github.com/washington-leadership-academy/wla/wiki/Call-to-Action)
