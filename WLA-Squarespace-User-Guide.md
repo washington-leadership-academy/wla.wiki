@@ -43,7 +43,8 @@
 - Summary Block
 - Button Block
 - Icons Block (Homepage Only)
-- Media Highlights
+
+[Media Highlights](https://github.com/washington-leadership-academy/wla/wiki/Media-Highlights)
 
 [Feature Block](https://github.com/washington-leadership-academy/wla/wiki/Feature-Block)
 
