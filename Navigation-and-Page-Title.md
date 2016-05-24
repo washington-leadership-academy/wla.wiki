@@ -18,4 +18,4 @@ The name for the page as it appears in the top of the browser window.
 
 ###What should these be different?
 
-Generally, you should keep the Navigation Title and Page Title the same. Aim to do so. There may be few instances when you need custom text for the navigation item that is different than the page title, but we don't recommend to do so.
+Generally, you should keep the Navigation Title and Page Title the same. Aim to do so. There may be few instances (ie. About Section) when you need custom text for the navigation item that is different than the page title, but we don't recommend to do so.
