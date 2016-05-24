@@ -8,8 +8,8 @@ In the **Home Menu,** click **Pages**, and then click into the page of which you
 ![screenshot](https://cloud.githubusercontent.com/assets/1167326/15505688/8372e81c-2192-11e6-87d2-f68f2048514e.png)
 
 Fill out the following fields under these tabs:
-Content > Title
-Summary Block > Summary Content
+- Content > Title
+- Summary Block > Summary Content
 
 ![](https://cloud.githubusercontent.com/assets/1198350/15508761/c4d4e808-219e-11e6-8c3e-78b59dac1c18.png)
 ![](https://cloud.githubusercontent.com/assets/1198350/15508762/c4e6cc08-219e-11e6-9339-6cea4bd570c3.png)
