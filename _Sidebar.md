@@ -43,6 +43,8 @@
 
 [Summary Block](https://github.com/washington-leadership-academy/wla/wiki/Summary-Block)
 
+[Feature Block](https://github.com/washington-leadership-academy/wla/wiki/Feature-Block)
+
 [Text Highlights](https://github.com/washington-leadership-academy/wla/wiki/Text-Highlights)
 
 [Image Highlights](https://github.com/washington-leadership-academy/wla/wiki/Image-Highlights)
