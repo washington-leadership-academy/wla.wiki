@@ -4,7 +4,6 @@ An icons block is used only on the homepage, to call out the three main features
 ![Example of the Icons Block](https://cloud.githubusercontent.com/assets/1198350/15511000/bbbde234-21a7-11e6-8449-730731be5c01.png)
 
 ##Adding an Icons block
-To modify the text, button, and hero image on the homepage, in the Home Menu, click Pages, and then click into Homepage in the page list.
 In the **Home Menu,** click **Pages**, and then click into Homepage in the page list. Click the **+** icon to add a component to the page and select **Icons Block**.
 
 ##Editing Icons block content
