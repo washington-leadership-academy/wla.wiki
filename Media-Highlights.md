@@ -17,9 +17,10 @@ This block's structure includes:
 - **Callout**
 - **Highlight 2**
 
+###Editing Highlights
+
 ![screenshot](https://cloud.githubusercontent.com/assets/1167326/15509614/12bcc394-21a2-11e6-9ea7-528645815050.png)
 
-###Editing Highlights
 The two highlights consist of the following fields (edit the fields in Squarespace as needed):
 - **Title**
 - **Description**
@@ -29,6 +30,9 @@ The two highlights consist of the following fields (edit the fields in Squarespa
 To show or hide a link inside of one of the highlights, fill in or clear the fields in the editor.
 
 ###Editing Callout
+
+![screenshot](https://cloud.githubusercontent.com/assets/1167326/15509848/f948885c-21a2-11e6-9efd-586271880330.png)
+
 The callout consists of:
 - **Text**
 - **Link Text**
