@@ -19,5 +19,9 @@ You can edit the content of the component either upon creation or also by clicki
 
 ![](https://cloud.githubusercontent.com/assets/1198350/15508761/c4d4e808-219e-11e6-8c3e-78b59dac1c18.png)
 ![](https://cloud.githubusercontent.com/assets/1198350/15510449/51cb02dc-21a5-11e6-941f-4ad1a8d5af95.png)
+
+How to add a regular button to the Button Block
 ![Adding a Button](https://cloud.githubusercontent.com/assets/1198350/15510346/f10a33be-21a4-11e6-9da9-ee5e2823b69c.gif)
+
+How to add donation button to the Button Block
 ![Adding a Donation Button](https://cloud.githubusercontent.com/assets/1198350/15510347/f115daca-21a4-11e6-906b-7f3a504b60e1.gif)
