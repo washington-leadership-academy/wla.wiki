@@ -44,7 +44,8 @@
 - Button Block
 - Icons Block (Homepage Only)
 - Media Highlights
-- Feature Block
+
+[Feature Block](https://github.com/washington-leadership-academy/wla/wiki/Feature-Block)
 
 [Text Highlights](https://github.com/washington-leadership-academy/wla/wiki/Text-Highlights)
 
