@@ -43,6 +43,8 @@
 
 [Summary Block](https://github.com/washington-leadership-academy/wla/wiki/Summary-Block)
 
+[Image Highlights](https://github.com/washington-leadership-academy/wla/wiki/Image-Highlights)
+
 [Image Gallery](https://github.com/washington-leadership-academy/wla/wiki/Image-Gallery)
 
 [Team Block](https://github.com/washington-leadership-academy/wla/wiki/Team-Block)
