@@ -11,6 +11,10 @@ You can edit the content of the component either upon creation or also by clicki
 Make sure to add a title to your block as it will allow you to easily determine which block is which in the Overview section of the page:
 ![screenshot](https://cloud.githubusercontent.com/assets/1167326/15506962/9bc715aa-2197-11e6-9f49-05123dbbdbf3.png)
 
-To edit the custom content for the block, go to the **Quote Block** tab. Here you can add **Quote Text**, an **Author Headshot** (we recommend a minimum image size of 300px by 300px), **Author Name**, and **Author Position**.
+To edit the custom content for the block, go to the **Quote Block** tab. Here you can add 
+- **Quote Text**
+- **Author Headshot** recommended image size: 300px by 300px
+- **Author Name**
+- **Author Position**
 
 ![screenshot](https://cloud.githubusercontent.com/assets/1167326/15507052/f967220e-2197-11e6-9834-696b784f17b2.png)
