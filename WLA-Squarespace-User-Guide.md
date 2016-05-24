@@ -50,5 +50,5 @@
 - Image Gallery
 - Team Block
 - Quote Block
-- Call to Action
+[Call to Action](https://github.com/washington-leadership-academy/wla/wiki/Call-to-Action)
 - Text
