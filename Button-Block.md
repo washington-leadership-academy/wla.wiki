@@ -1,7 +1,7 @@
 ##Button block
 A button block is a variation on the [summary block](https://github.com/washington-leadership-academy/wla/wiki/Summary-Block). In addition to offering a broad overview of a page's content, it also provides custom styles for a button. This is useful if you need to provide a call to action toward the top of the page— but be cautious not to overuse this block.
 
-![Example of a Button Block](https://cloud.githubusercontent.com/assets/1198350/15508697/768969a8-219e-11e6-81f2-11bfe786b16a.png)
+![Example of a Button Block](https://cloud.githubusercontent.com/assets/1198350/15509748/99a4f5c0-21a2-11e6-9b1d-3a7aadc1a68f.png)
 
 ##Adding a Summary block
 In the **Home Menu,** click **Pages**, and then click into the page of which you want to add a **Summary Block**. Click the **+** icon to add a component to the page and select **Call to Action**.
