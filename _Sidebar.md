@@ -41,6 +41,8 @@
 ###Custom Content on a page (aka Custom Post Types):
 [Custom Hero (Homepage Only)](https://github.com/washington-leadership-academy/wla/wiki/Custom-Hero-(Homepage-Only))
 
+[Image Gallery](https://github.com/washington-leadership-academy/wla/wiki/Image-Gallery)
+
 [Team Block](https://github.com/washington-leadership-academy/wla/wiki/Team-Block)
 
 [Quote Block](https://github.com/washington-leadership-academy/wla/wiki/Quote-Block)
