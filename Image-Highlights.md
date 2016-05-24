@@ -5,3 +5,14 @@ In the **Home Menu,** click **Pages**, and then click into the page oh which you
 
 ##Editing Block Content
 You can edit the content of the component either upon creation or also by clicking the **cog** icon on the component tile.
+
+Optionally, **Add a Title** in the first tab. This title will be used as the component title on the live site and also will display on the tile of the Squarespace interface in the page's overview.
+
+![screenshot](https://cloud.githubusercontent.com/assets/1167326/15508549/ed8b7db2-219d-11e6-9828-656b3071c0a5.png)
+
+This block accommodates **3 Highlights**. Click on the **Image Highlights** tab in the editor to 
+- **upload images**
+- **add titles**
+- **add image descriptions**
+
+![screenshot](https://cloud.githubusercontent.com/assets/1167326/15508721/92343c78-219e-11e6-9766-e1b010ac160f.png)
