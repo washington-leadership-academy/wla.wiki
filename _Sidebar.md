@@ -45,6 +45,7 @@
 
 [Button Block](https://github.com/washington-leadership-academy/wla/wiki/Button-Block)
 
+[Icons Block](https://github.com/washington-leadership-academy/wla/wiki/Icons-Block-(Homepage-Only))
 [Media Highlights](https://github.com/washington-leadership-academy/wla/wiki/Media-Highlights)
 
 [Feature Block](https://github.com/washington-leadership-academy/wla/wiki/Feature-Block)
