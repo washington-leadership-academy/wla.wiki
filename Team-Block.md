@@ -10,16 +10,17 @@ Optionally, **Add a Title** in the first tab. This title will be used as the com
 
 ![screenshot](https://cloud.githubusercontent.com/assets/1167326/15507295/0c5cea96-2199-11e6-86ab-ba8309dc814f.png)
 
-##Adding/Editing Team Members
+##Adding/Editing/Removing Team Members
 This component is set to accommodate up to **20 team members**. To add more than 20, you must add another Team Block.
 
 To add a team member, go to the **Team Block** tab.
 
 ![screenshot](https://cloud.githubusercontent.com/assets/1167326/15507399/7762a538-2199-11e6-897a-c91dfeb16077.png)
 
+Here you can add a team member's
+- **Photo** recommended image size: 300px wide by 200px tall
+- **Name**
+- **Position**
+- **Bio**
 
-To edit the custom content for the block, go to the **Team Block** tab. Here you can add 
-- **Quote Text**
-- **Author Headshot** recommended image size: 300px by 300px
-- **Author Name**
-- **Author Position**
+To **Remove** a team member, simply remove their photo and any text in the team member's fields.
