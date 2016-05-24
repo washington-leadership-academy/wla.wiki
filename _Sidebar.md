@@ -43,6 +43,8 @@
 
 [Summary Block](https://github.com/washington-leadership-academy/wla/wiki/Summary-Block)
 
+[Button Block](https://github.com/washington-leadership-academy/wla/wiki/Button-Block)
+
 [Media Highlights](https://github.com/washington-leadership-academy/wla/wiki/Media-Highlights)
 
 [Feature Block](https://github.com/washington-leadership-academy/wla/wiki/Feature-Block)
